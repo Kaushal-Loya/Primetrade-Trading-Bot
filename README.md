@@ -200,14 +200,8 @@ The project follows PEP 8 and uses:
 # Add tests as needed
 python -m pytest tests/
 ```
-
-## License
-
-This project is for educational purposes as part of the Primetrade.ai hiring process.
-
 ## Support
 
 For issues or questions:
 1. Check the logs in `logs/` directory
 2. Verify API credentials are correct
-3. Ensure testnet account has sufficient funds
